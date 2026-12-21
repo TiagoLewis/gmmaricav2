@@ -543,7 +543,13 @@ details p{padding:0 22px 20px;color:var(--pmut);font-size:15px}
 .ppost i{display:block;height:9px;border-radius:6px;background:#0d234d;margin-top:8px}
 .plink{height:34px;width:2px;margin:8px 0 8px 26px;background:var(--grad-btn);position:relative;z-index:1}
 .pres{display:flex;gap:14px;align-items:center;background:rgba(62,224,124,.08);border:1px solid rgba(62,224,124,.3);border-radius:18px;padding:18px}
-.pres b{display:block;font-size:19px}.pres small{color:#cfd1d8;font-size:13.5px}
+.pres b{display:block;font-size:19px}
+.selnum{position:relative;z-index:1;display:flex;align-items:baseline;gap:12px;margin:6px 0 4px}
+.selnum b{font-size:clamp(64px,9vw,96px);line-height:.9;font-weight:800;background:linear-gradient(90deg,#fff07a,#ffe14d 45%,#ffd400);-webkit-background-clip:text;background-clip:text;color:transparent}
+.selnum span{font-size:18px;font-weight:700;line-height:1.2}
+.selnum span small{display:block;color:#cfd1d8;font-size:13.5px;font-weight:500}
+.selsep{height:1px;background:rgba(255,255,255,.1);margin:72px 0}
+@media (max-width:900px){.selsep{margin:48px 0}}.pres small{color:#cfd1d8;font-size:13.5px}
 .bigck{width:46px;height:46px;border-radius:14px;background:#13853e;display:grid;place-items:center;flex:none;box-shadow:0 10px 24px -8px rgba(31,174,84,.7)}
 .bigck svg{width:24px;height:24px;color:#fff}
 /* ---------- DEPOIMENTOS ---------- */
@@ -827,11 +833,37 @@ addEventListener('load',function(){setTimeout(go,9000)});})();
   </div>
 </section>
 
-<section class="light white pad proof notch" style="--prev:var(--paper)">
+<section class="light white pad proof notch" style="--prev:var(--paper)" id="banca">
+  <div class="wrap pgrid">
+    <div>
+      <span class="eyebrow rv">// banca contratada</span>
+      <h2 class="rv d1">A banca da GM de Maricá é o <b class="g">Instituto Selecon</b>, e nela já aprovamos <b class="g">147 alunos</b> na Guarda de Niterói</h2>
+      <p class="lead rv d2" style="margin:18px 0 22px">O <b style="color:var(--pink)">Instituto Selecon</b> é a banca contratada para o concurso da Guarda Municipal de Maricá. Foi com essa mesma banca que o Instituto Souto aprovou <b style="color:var(--pink)">147 alunos na Guarda Municipal de Niterói</b>. Aqui você estuda com quem já sabe como a Selecon cobra.</p>
+      <ul class="pchecks rv d3">
+        <li><b>Banca definida:</b> Instituto Selecon contratado para a GM de Maricá</li>
+        <li><b>147 aprovados:</b> resultado do Instituto Souto na Guarda Municipal de Niterói, com a Selecon</li>
+        <li><b>Experiência na banca:</b> o mesmo padrão de prova, agora na GM de Maricá</li>
+      </ul>
+      <div class="cta-row rv d4" style="margin-top:28px"><a class="btn" href="#preco"><span class="ic"><svg><use href="#i-shield"/></svg></span>Quero ser aprovado com a Selecon</a></div>
+    </div>
+    <div class="ptl rv d1">
+      <span class="stamp">BANCA<br>SELECON</span>
+      <div class="pstep">
+        <span class="ptag2">GM DE NITERÓI · SELECON</span>
+        <div class="selnum"><b data-count="147">147</b><span>alunos aprovados<small>com o Instituto Souto</small></span></div>
+      </div>
+      <div class="plink"></div>
+      <div class="pstep ok">
+        <span class="ptag2">GM DE MARICÁ · SELECON</span>
+        <div class="pres"><span class="bigck"><svg><use href="#i-check"/></svg></span><div><b>Mesma banca</b><small>Você estuda com quem já aprovou na Selecon</small></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap"><div class="selsep"></div></div>
   <div class="wrap pgrid">
     <div>
       <span class="eyebrow rv">// prova do método</span>
-      <h2 class="rv d1">Ele acertou as matérias da <b class="g">GM de Duque de Caxias</b> antes do edital sair</h2>
+      <h3 class="rv d1" style="font-size:clamp(26px,3.2vw,38px);line-height:1.12">Ele acertou as matérias da <b class="g">GM de Duque de Caxias</b> antes do edital sair</h3>
       <p class="lead rv d2" style="margin:18px 0 22px">Antes da publicação do edital, o Prof. Ismael apontou as matérias que a <b style="color:var(--pink)">banca IDIB</b> ia cobrar no concurso da Guarda Municipal de Duque de Caxias. Quando o edital saiu, <b style="color:var(--pink)">as matérias bateram</b>. É esse mesmo raio-X da banca que você recebe no Preparatório GM Maricá.</p>
       <ul class="pchecks rv d3">
         <li><b>Método testado:</b> previsão confirmada em concurso de Guarda Municipal no RJ</li>
@@ -899,7 +931,7 @@ addEventListener('load',function(){setTimeout(go,9000)});})();
       <div class="ed-i hot rv"><span class="icn"><svg><use href="#i-trend"/></svg></span><div><small>Concurso</small><b>Confirmado pelo prefeito</b></div></div>
       <div class="ed-i rv d1"><span class="icn"><svg><use href="#i-target"/></svg></span><div><small>Conteúdo</small><b>Baseado no último edital</b></div></div>
       <div class="ed-i hot rv d2"><span class="icn"><svg><use href="#i-trophy"/></svg></span><div><small>Atualização pós-edital</small><b>Grátis</b><em>sem pagar nada a mais</em></div></div>
-      <div class="ed-i rv d3"><span class="icn"><svg><use href="#i-pen"/></svg></span><div><small>Banca</small><b>A definir</b><em>atualizamos assim que sair</em></div></div>
+      <div class="ed-i hot rv d3"><span class="icn"><svg><use href="#i-pen"/></svg></span><div><small>Banca contratada</small><b>Instituto Selecon</b><em>147 aprovados na GM de Niterói</em></div></div>
     </div>
 
     <div class="disc" id="disciplinas">
@@ -1031,7 +1063,7 @@ addEventListener('load',function(){setTimeout(go,9000)});})();
       <h2 class="rv d1">Um dos melhores salários de <b class="g">Guarda Municipal do RJ</b></h2>
       <p class="lead rv d2" style="margin:18px 0 10px">O concurso da Guarda Municipal de Maricá foi <b style="color:var(--pink)">confirmado pelo prefeito</b>, com <b style="color:var(--pink)">edital previsto para 2026</b>, <b style="color:var(--pink)">sem limite de idade</b> e com uma remuneração que está entre as melhores do estado. O relógio está correndo: quem começa agora sai na frente.</p>
       <div class="ocard rv"><span class="icn"><svg><use href="#i-shield"/></svg></span><div><small>Cargo</small><h3>Guarda Municipal de Maricá</h3><p>Sem limite de idade: a sua grande oportunidade nas carreiras policiais.</p></div></div>
-      <div class="ocard rv d1"><span class="icn"><svg><use href="#i-pen"/></svg></span><div><small>Edital</small><h3>Previsto para 2026</h3><p>Banca, vagas e datas saem com o edital, e o curso é atualizado sem custo. Quem começa agora chega na prova um nível acima.</p></div></div>
+      <div class="ocard rv d1"><span class="icn"><svg><use href="#i-pen"/></svg></span><div><small>Edital</small><h3>Previsto para 2026</h3><p>Banca contratada: <b>Instituto Selecon</b>. Vagas e datas saem com o edital, e o curso é atualizado sem custo. Quem começa agora chega na prova um nível acima.</p></div></div>
       <div class="salary rv d2">
         <div class="v"><sup>R$</sup><span data-count="9530" data-dec="2">9.530,00</span><small>por mês</small></div>
         <p>Salário de <b>até R$ 9.530,00</b>, estabilidade e uma carreira na segurança pública. Essa pode ser a oportunidade que você estava esperando.</p>
