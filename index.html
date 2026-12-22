@@ -1470,11 +1470,7 @@ const showToast=()=>{
 setTimeout(()=>{showToast();setInterval(showToast,9000)},4000);
 </script>
 <!-- Hubla: rastreamento de UTMs (tag da conta, vale para todas as paginas) -->
-<script>
-(function(){var d=0,go=function(){if(d)return;d=1;var t=document.createElement('script');t.src='https://data.hub.la/hub.min.js?wk=wk_ge7WD9tOLUSjFyTnQ2jzczczeEO2';t.async=1;document.body.appendChild(t)};
-['scroll','touchstart','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,go,{once:true,passive:true})});
-addEventListener('load',function(){setTimeout(go,9000)});})();
-</script>
+<script async src="https://data.hub.la/hub.min.js?wk=wk_ge7WD9tOLUSjFyTnQ2jzczczeEO2"></script>
 <!-- Checkout Hubla: repassa UTMs/fbclid da URL; sem origem usa organico/site (nunca "teste") -->
 <script>
 (function(){
